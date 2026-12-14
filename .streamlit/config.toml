@@ -1,0 +1,23 @@
+# Serve over HTTPS so phone browsers allow microphone access (certs from scripts/make_cert.py).
+[server]
+sslCertFile = "certs/cert.pem"
+sslKeyFile = "certs/key.pem"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# CoughSense sky-blue design (cards, pills and layout are styled in app.py CSS)
+[theme]
+base = "light"
+primaryColor = "#0B6FC4"             # accent: sliders, selected toggle, Run simulation button
+backgroundColor = "#DCEFFC"          # page background
+secondaryBackgroundColor = "#EEF6FD" # inset elements: dropdowns, upload box
+textColor = "#0B2540"
+borderColor = "#C9DFF0"
+baseRadius = "10px"
+headingFontWeights = 600
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, sans-serif"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap, monospace"

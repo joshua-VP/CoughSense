@@ -1,0 +1,7 @@
+venv/
+raw/
+processed/
+debug_recordings/
+certs/
+__pycache__/
+*.pyc

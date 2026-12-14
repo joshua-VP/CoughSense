@@ -1,0 +1,11 @@
+{
+  "params": 23617,
+  "int8_size_kb": 47.4,
+  "float_keras_size_kb": 408.9,
+  "float_test_accuracy": 0.941,
+  "int8_test_accuracy": 0.9406,
+  "float_test_f1": 0.9404,
+  "int8_test_f1": 0.9401,
+  "agreement_float_vs_int8": 0.9983,
+  "n_test": 8572
+}
