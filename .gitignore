@@ -5,3 +5,8 @@ debug_recordings/
 certs/
 __pycache__/
 *.pyc
+# firmware: build output, downloaded TensorFlow Lite Micro, device HTTPS key
+firmware/.pio/
+firmware/lib/esp-tflite-micro/
+firmware/lib/esp-nn/
+firmware/src/generated/tls_cert.h
